@@ -1,1 +1,0 @@
-# jexterv-personalportfolio-nstp1
